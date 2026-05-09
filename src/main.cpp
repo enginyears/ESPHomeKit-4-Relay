@@ -4,8 +4,8 @@
 // ── WiFi & Pairing ────────────────────────────────────────────────────────────
 // TIP: Move these to a secrets.h file and #include it here so you never
 // accidentally push your password to GitHub.
-#define WIFI_SSID     "JioFiber-4G"
-#define WIFI_PASS     "hanumanji"
+#define WIFI_SSID     "XXXXXXXXX"
+#define WIFI_PASS     "XXXXXXXXX"
 #define PAIRING_CODE  "95271546"
 
 // ── Relay Active Level ────────────────────────────────────────────────────────
